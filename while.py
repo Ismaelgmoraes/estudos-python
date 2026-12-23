@@ -1,6 +1,8 @@
-valor_inicial = 1
+corpo_cobra = [12, 11, 10, 9, 8, 7]
 
-while (valor_inicial <= 10):
-    print("valor: ", valor_inicial)
-    valor_inicial +=1
-print("Movimento encerrado")
+# Percorrendo a lista
+for numero, segmento in enumerate(corpo_cobra, start=1):
+    print(f"{numero}º segmento | Valor: {segmento}")
+
+# Quantidade de elementos
+print(f"Total de segmentos: {len(corpo_cobra)}")
